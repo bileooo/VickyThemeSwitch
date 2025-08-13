@@ -1,0 +1,31 @@
+﻿<Window x:Class="VickyThemeSwitch.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:VickyThemeSwitch"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Background="#191919">
+        <ToggleButton Content="ababaaa"
+                      HorizontalAlignment="Center"
+                      VerticalAlignment="Center"/>
+        <Grid Width="80" Height="50" >
+            <Rectangle Width="1" Height="1" Fill="#55FFFFFF" Margin="60,22,19,27" />
+            <Rectangle Width="1" Height="1" Fill="#55FFFFFF" Margin="37,33,42,16"  />
+            <Rectangle Width="1" Height="1" Fill="#55FFFFFF" Margin="66,10,12,39" />
+            <Rectangle Width="1" Height="1" Fill="#55FFFFFF" Margin="50,10,29,38" />
+            <Rectangle Width="1" Height="1" Fill="#55FFFFFF" Margin="45,25,34,24" />
+            <Rectangle Width="1" Height="1" Fill="#55FFFFFF" Margin="43,36,36,14" />
+            <Rectangle Width="1" Height="1" Fill="#55FFFFFF" Margin="26,40,53,9" />
+            <Rectangle Width="1" Height="1" Fill="#55FFFFFF" Margin="50,39,28,10" />
+            <Rectangle Width="1" Height="1" Fill="#55FFFFFF" Margin="22,38,58,11" />
+            <Rectangle Width="1" Height="1" Fill="#55FFFFFF" Margin="22,40,58,9" />
+            <Rectangle Width="1" Height="1" Fill="#55FFFFFF" Margin="7,11,72,38" />
+            <Rectangle Width="1" Height="1" Fill="#55FFFFFF" Margin="23,19,56,30" />
+            <Rectangle Width="1" Height="1" Fill="#55FFFFFF" Margin="14,30,65,19" />
+            <Rectangle Width="1" Height="1" Fill="#55FFFFFF" Margin="67,40,12,9" />
+            <Rectangle Width="1" Height="1" Fill="#55FFFFFF" Margin="32,8,47,41" />
+        </Grid>
+    </Grid>
+</Window>
